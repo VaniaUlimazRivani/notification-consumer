@@ -1,0 +1,15 @@
+{
+  "name": "vania/notification-consumer-php",
+  "description": "RabbitMQ notification consumer in PHP (SQL rewrite dari Go)",
+  "type": "project",
+  "require": {
+    "php": "^8.1",
+    "php-amqplib/php-amqplib": "^3.0",
+    "vlucas/phpdotenv": "^5.5"
+  },
+  "autoload": {
+    "psr-4": {
+      "App\\": "src/"
+    }
+  }
+}
